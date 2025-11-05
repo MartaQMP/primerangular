@@ -1,0 +1,28 @@
+<div id="div1">
+  <h1 id="titulo">Tabla Multiplicar</h1>
+  <form (ngSubmit)="hacerMultiplicacion()" #form="ngForm">
+    <label class="form-label">Dime un numero:</label>
+    <input class="form-control" type="number" name="cajaNumero" #cajaNumero value="0" />
+    <br />
+    <button class="btn btn-warning">Hacer tabla</button>
+  </form>
+  <hr />
+  @if (resultados.length!==0) {
+  <table class="table table-striped">
+    <thead>
+      <tr>
+        <th>Operacion</th>
+        <th>Resultado</th>
+      </tr>
+    </thead>
+    <tbody>
+      @for (num of resultados; track num; let i=$index) {
+      <tr>
+        <td>{{ multiplicador }} * {{ i + 1 }} =</td>
+        <td>{{ num }}</td>
+      </tr>
+      }
+    </tbody>
+  </table>
+  }
+</div>

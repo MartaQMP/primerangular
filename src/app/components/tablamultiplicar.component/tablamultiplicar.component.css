@@ -1,0 +1,10 @@
+table {
+  width: 50%;
+  margin: auto;
+}
+input {
+  width: 20%;
+  margin: auto;
+  display: block;
+  text-align: center;
+}

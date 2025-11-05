@@ -1,0 +1,12 @@
+<div id="div1">
+  <h1 id="titulo">Sumar numeros</h1>
+  <form #sumarForm="ngForm">
+    <label class="form-label">Numero 1</label>
+    <input class="form-control" type="number" name="cajaNumero1" #cajaNumero1 />
+    <label class="form-label">Numero 2</label>
+    <input class="form-control" type="number" name="cajaNumero2" #cajaNumero2 /><br />
+    <button (click)="sumarNumeros()" class="btn btn-success">Mostrar suma</button>
+  </form>
+  <hr>
+  <h2>La suma es {{ suma }}</h2>
+</div>
